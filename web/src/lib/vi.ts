@@ -1,0 +1,749 @@
+/**
+ * Vietnamese translation of the interface. Each key is the English text used in the code.
+ * `{0}` is a value, `{0|wallet|wallets}` picks the singular or plural form for that value.
+ *
+ * tr() only accepts keys of this table, so a new text without a translation fails the type check.
+ */
+export const UI_VI = {
+  // ---------- Shared ----------
+  'Cannot reach the app': 'Không kết nối được ứng dụng',
+  'The app has stopped or lost its connection. Run START.bat again.':
+    'Ứng dụng đã dừng hoặc mất kết nối. Hãy chạy lại START.bat.',
+  'HTTP error {0}': 'Lỗi HTTP {0}',
+  'not updated yet': 'chưa cập nhật',
+  'just now': 'vừa xong',
+  '{0} {0|second|seconds} ago': '{0} giây trước',
+  '{0} {0|minute|minutes} ago': '{0} phút trước',
+  '{0} {0|hour|hours} ago': '{0} giờ trước',
+  'The app state is not ready yet': 'Trạng thái ứng dụng chưa sẵn sàng',
+  'Settings saved': 'Đã lưu cài đặt',
+  'Loading': 'Đang tải',
+  'Copied {0}': 'Đã copy {0}',
+  'The browser does not allow copying': 'Trình duyệt không cho phép copy',
+  'Copy address': 'Copy địa chỉ',
+  'Enter a number from {0} to {1}': 'Nhập số từ {0} đến {1}',
+  'Close': 'Đóng',
+  'Previous page': 'Trang trước',
+  'Next page': 'Trang sau',
+  'Dismiss notification': 'Đóng thông báo',
+  'Wallet': 'Ví',
+  'Master Gas Wallet': 'Master Gas Wallet',
+  'Destination wallet': 'Ví đích',
+  'Source wallets': 'Ví nguồn',
+  '{0} {0|wallet|wallets}': '{0} ví',
+  '{0}/{1} wallets': '{0}/{1} ví',
+  'Balance': 'Số dư',
+  'Amount': 'Số lượng',
+  'Status': 'Trạng thái',
+  'Time': 'Thời gian',
+  'Type': 'Loại',
+  'Error': 'Lỗi',
+  'Delete': 'Xóa',
+  'Save changes': 'Lưu thay đổi',
+  'First page': 'Trang đầu',
+  'Last page': 'Trang cuối',
+  'Stop': 'Dừng',
+  'Scan balances': 'Quét số dư',
+  'The balances of {0} {0|wallet|wallets} are missing or incomplete, so totals and lists can be too low.':
+    'Số dư của {0} ví còn thiếu hoặc chưa đủ, nên các tổng số và danh sách có thể thấp hơn thực tế.',
+  'They are being read right now.': 'Các ví này đang được đọc.',
+  'Read only these': 'Chỉ đọc các ví này',
+
+  // ---------- Page frame ----------
+  'Dashboard': 'Dashboard',
+  'Gas Manager': 'Gas Manager',
+  'Wallets': 'Quản lý ví',
+  'Token portfolio': 'Danh mục token',
+  'Batch transfer': 'Chuyển hàng loạt',
+  'Transaction history': 'Lịch sử giao dịch',
+  'Settings': 'Cài đặt',
+  'Language': 'Ngôn ngữ',
+  'No keys in RAM': 'Không có khóa trong RAM',
+  'Private keys removed from memory': 'Đã xóa private key khỏi bộ nhớ',
+  'Auto-lock is paused while transactions are running': 'Tự khóa tạm hoãn khi đang chạy giao dịch',
+  'Locks automatically when idle': 'Tự khóa khi không hoạt động',
+  'Lock wallets': 'Khóa ví',
+  'Lock wallets?': 'Khóa ví?',
+  'Not now': 'Để sau',
+  '{0} private {0|key|keys} will be removed from memory.': '{0} private key sẽ bị xóa khỏi bộ nhớ.',
+  'The running batch will pause. Unlock again and click Resume to finish it.':
+    'Đợt giao dịch đang chạy sẽ tạm dừng. Mở khóa lại rồi bấm Tiếp tục để chạy nốt.',
+  'The running batch will pause. Import the keys again and click Resume to finish it.':
+    'Đợt giao dịch đang chạy sẽ tạm dừng. Import lại rồi bấm Tiếp tục để chạy nốt.',
+  'You are in a temporary session, so the private keys will be gone from the app for good. The address list is kept.':
+    'Bạn đang dùng phiên tạm nên private key sẽ mất hẳn khỏi ứng dụng. Danh sách địa chỉ vẫn được giữ.',
+  'Main pages': 'Trang chính',
+  'v{0}, running locally': 'v{0}, chạy local',
+  'TEST: ': 'THỬ NGHIỆM: ',
+  'App connection lost': 'Mất kết nối ứng dụng',
+  'Checking RPC': 'Đang kiểm tra RPC',
+  'No RPC connection': 'Không kết nối được RPC',
+  'Balance scan progress': 'Tiến độ quét số dư',
+  'A batch is running': 'Có đợt giao dịch đang chạy',
+  'View progress': 'Xem tiến độ',
+  'The interface ran into an error': 'Giao diện gặp lỗi',
+  'Reload page': 'Tải lại trang',
+  'Any running batch continues in the app. Details: {0}':
+    'Đợt giao dịch đang chạy (nếu có) vẫn tiếp tục ở phía ứng dụng. Chi tiết: {0}',
+  'Balances read so far are kept': 'Số dư đã đọc được vẫn giữ lại',
+
+  // ---------- Lock screen ----------
+  'Unlocked {0} {0|wallet|wallets}': 'Đã mở khóa {0} ví',
+  'The vault is locked': 'Kho ví đang khóa',
+  '{0} {0|wallet|wallets} in the list': '{0} ví trong danh sách',
+  '{0} {0|batch was|batches were} interrupted. Unlock to continue.':
+    'Có {0} đợt giao dịch bị gián đoạn. Mở khóa để tiếp tục.',
+  'Password': 'Mật khẩu',
+  'Too many wrong attempts, try again in {0} {0|second|seconds}': 'Sai nhiều lần, thử lại sau {0} giây',
+  'Unlock': 'Mở khóa',
+  'Forgot password': 'Quên mật khẩu',
+  'Delete encrypted vault': 'Xóa kho mã hóa',
+  'Keep the vault': 'Giữ lại kho',
+  'DELETE VAULT': 'XOA KHO',
+  'Type DELETE VAULT to confirm': 'Gõ XOA KHO để xác nhận',
+  'Encrypted vault deleted': 'Đã xóa kho mã hóa',
+  'Delete permanently': 'Xóa vĩnh viễn',
+  'Deleting the vault removes every private key saved on this computer. Do this only if you have a copy of your private keys somewhere else.':
+    'Xóa kho sẽ xóa mọi private key đã lưu trên máy này. Chỉ làm khi bạn còn bản sao private key ở nơi khác.',
+
+  // ---------- Import private keys ----------
+  'Imported {0} {0|wallet|wallets}': 'Đã import {0} ví',
+  'Import {0} {0|wallet|wallets}': 'Import {0} ví',
+  'Check': 'Kiểm tra',
+  'Private key list': 'Danh sách private key',
+  'One key per line (64 hex characters, with or without 0x). A CSV may also have label and address columns.':
+    'Mỗi dòng một khóa (64 ký tự hex, có hoặc không có 0x). Với CSV có thể thêm cột nhãn và địa chỉ.',
+  'Seed phrase list': 'Danh sách seed phrase',
+  'One seed phrase per line (12 to 24 English words). A CSV may also have label and address columns.':
+    'Mỗi dòng một seed phrase (12 đến 24 từ tiếng Anh). Với CSV có thể thêm cột nhãn và địa chỉ.',
+  'Wallets per seed phrase': 'Số ví lấy từ mỗi seed phrase',
+  "Taken in order from the first one (Account 1, 2, 3… in MetaMask, path m/44'/60'/0'/0/n). A line with an address imports only that wallet.":
+    "Lấy lần lượt từ ví đầu tiên (Account 1, 2, 3… trong MetaMask, đường dẫn m/44'/60'/0'/0/n). Dòng có ghi địa chỉ thì chỉ import đúng ví đó.",
+  'The seed phrase itself is not saved.': 'Bản thân seed phrase không được lưu.',
+  'Choose TXT / CSV file': 'Chọn file TXT / CSV',
+  'Hide content': 'Ẩn nội dung',
+  'Show content': 'Hiện nội dung',
+  '{0} valid {0|wallet|wallets}': '{0} ví hợp lệ',
+  '{0} of them {0|is|are} already in the list and will get {0|its key|their keys} back.':
+    'Trong đó {0} ví đã có trong danh sách và được nạp lại khóa.',
+  'Compare the addresses below with your own wallets before importing.':
+    'Hãy đối chiếu địa chỉ bên dưới với ví của bạn trước khi import.',
+  'Skipped {0} duplicate {0|key|keys}.': 'Bỏ qua {0} khóa trùng lặp.',
+  '{0} {0|line|lines} could not be imported': '{0} dòng không import được',
+  'Line {0}': 'Dòng {0}',
+  'The keys will be encrypted with your vault password and saved on this computer.':
+    'Khóa sẽ được mã hóa bằng mật khẩu kho rồi lưu trên máy này.',
+  'The keys stay in memory only and are gone when the app closes. To save them, create an encrypted vault in Settings.':
+    'Khóa chỉ nằm trong bộ nhớ và mất khi tắt ứng dụng. Muốn lưu lại, hãy tạo kho mã hóa trong Cài đặt.',
+  'The list is too long (16 MB at most)': 'Danh sách quá dài (tối đa 16 MB)',
+  '{0} lines loaded': 'Đã nạp {0} dòng',
+  'Such a long list is not shown here.': 'Danh sách dài như vậy không hiện ở đây.',
+  'Clear': 'Bỏ danh sách',
+  'and {0} more': 'và {0} dòng nữa',
+  'The first {0} of {1} addresses': '{0} địa chỉ đầu tiên trong tổng số {1}',
+  'Private keys never leave this computer. Only the wallet addresses are sent to the RPC to read balances.':
+    'Private key không bao giờ rời máy này. Chỉ địa chỉ ví được gửi tới RPC để đọc số dư.',
+
+  // ---------- Transaction batch ----------
+  'Preview': 'Bản xem trước',
+  'Running': 'Đang chạy',
+  'Completed': 'Hoàn tất',
+  'Partly done': 'Có ví chưa xong',
+  'Cancelled': 'Đã hủy',
+  'Interrupted': 'Bị gián đoạn',
+  'Waiting': 'Chờ đến lượt',
+  'Needs checking': 'Cần kiểm tra',
+  'Sending': 'Đang gửi',
+  'Unknown': 'Không rõ',
+  'Stopping. Transactions already broadcast are still tracked until they finish.':
+    'Đang dừng. Giao dịch đã phát vẫn được theo dõi tới cùng.',
+  'Resuming': 'Đang tiếp tục',
+  'Resume': 'Tiếp tục',
+  'Retrying': 'Đang thử lại',
+  'Continue {0} unfinished {0|wallet|wallets}': 'Chạy tiếp {0} ví chưa xong',
+  'Retry {0} unfinished {0|wallet|wallets}': 'Thử lại {0} ví chưa xong',
+  'Batch cancelled': 'Đã hủy đợt giao dịch',
+  'Cancel the rest': 'Hủy phần còn lại',
+  'Batch progress': 'Tiến độ đợt giao dịch',
+  'Succeeded': 'Thành công',
+  'Failed': 'Thất bại',
+  'In progress': 'Đang xử lý',
+  'Skipped / cancelled': 'Bỏ qua / hủy',
+  '{coin} swept': '{coin} đã thu hồi',
+  '{coin} received': '{coin} ví đích đã nhận',
+  'Tokens received': 'Token đã nhận',
+  'Total gas fees': 'Tổng phí gas',
+  'Started': 'Bắt đầu',
+  'Sweep {coin} to Master Gas Wallet': 'Thu hồi {coin} về Master Gas Wallet',
+  '{0} sent to': '{0} chuyển tới',
+  'No private keys in memory': 'Chưa có private key trong bộ nhớ',
+  'Import the source wallets again before you click Resume.': 'Hãy import lại ví nguồn trước khi bấm Tiếp tục.',
+  'Import the source wallets and the Master Gas Wallet again before you click Resume.':
+    'Hãy import lại ví nguồn và Master Gas Wallet trước khi bấm Tiếp tục.',
+  'Results of transactions already broadcast are still checked automatically.':
+    'Kết quả các giao dịch đã phát vẫn được đối chiếu tự động.',
+  '{0} {0|wallet has|wallets have} finished the token transfer and only the {coin} sweep is left. Continuing will not transfer the token again.':
+    '{0} ví đã chuyển token xong, chỉ còn bước thu hồi {coin}. Chạy tiếp sẽ không chuyển token lần nữa.',
+  'Open Gas Manager': 'Mở Gas Manager',
+  '{0} {0|wallet|wallets} received {coin} but did not finish the token transfer. Retry, or sweep the {coin} back to the Master Gas Wallet.':
+    '{0} ví đã nhận {coin} nhưng chưa chuyển xong token. Hãy thử lại, hoặc thu hồi {coin} về Master Gas Wallet.',
+  'received {0}': 'thực nhận {0}',
+  'Sweep {coin}': 'Thu hồi {coin}',
+  'I have checked': 'Đã kiểm tra',
+  'Send again a transaction with an unknown result?': 'Gửi lại giao dịch không rõ kết quả?',
+  'Do not send': 'Chưa gửi',
+  'Sending again': 'Đang gửi lại',
+  '{coin} was not transferred, send again': '{coin} chưa được chuyển, gửi lại',
+  'Token was not transferred, send again': 'Token chưa được chuyển, gửi lại',
+  'The app could not tell whether the earlier transfer succeeded.':
+    'Ứng dụng không xác định được lần chuyển trước đã thành công hay chưa.',
+  'Open the source and destination wallets on a block explorer and look. If the {0} already arrived and you send again, the {0} may be transferred twice.':
+    'Hãy mở ví nguồn và ví đích trên trang block explorer để xem. Nếu {0} đã tới ví đích mà bạn vẫn gửi lại, {0} có thể bị chuyển hai lần.',
+  'All ({0})': 'Tất cả ({0})',
+  'In progress ({0})': 'Đang xử lý ({0})',
+  'Failed or cancelled ({0})': 'Thất bại hoặc đã hủy ({0})',
+  'Finished ({0})': 'Đã xong ({0})',
+
+  // ---------- Preview and confirmation ----------
+  'Transfer {0}': 'Chuyển {0}',
+  'Total amount': 'Tổng số lượng',
+  'Eligible wallets': 'Ví đủ điều kiện',
+  'Ineligible wallets': 'Ví không đủ điều kiện',
+  'Gas price': 'Giá gas',
+  'Master Gas Wallet receives the {coin}': 'Master Gas Wallet nhận {coin}',
+  'Gas fees': 'Phí gas',
+  'Gas and Master Gas Wallet': 'Gas và Master Gas Wallet',
+  'Total {coin} to fund': 'Tổng {coin} cần cấp',
+  'Total estimated gas': 'Tổng gas dự kiến',
+  'Current {coin} in Master Gas Wallet': '{coin} hiện có trong Master Gas Wallet',
+  'Master Gas Wallet after funding': 'Master Gas Wallet còn lại sau khi cấp',
+  'Master Gas Wallet after the sweep': 'Master Gas Wallet sau khi thu hồi',
+  'Master Gas Wallet reserve': 'Mức dự trữ của Master Gas Wallet',
+  'Fees are paid from the {coin} of each source wallet. The Master Gas Wallet is not used.':
+    'Phí trừ thẳng vào {coin} của từng ví nguồn, không dùng tới Master Gas Wallet.',
+  'The amount above is what the destination receives, after fees.':
+    'Số lượng ở trên là số ví đích nhận được, đã trừ phí.',
+  'After the token transfer, all {coin} left in the source wallets goes to the Master Gas Wallet, including {coin} they held before.':
+    'Sau khi chuyển token, toàn bộ {coin} còn lại của ví nguồn sẽ về Master Gas Wallet, kể cả {coin} vốn có từ trước.',
+  'The Master Gas Wallet does not have enough {coin} to fund {0} {0|wallet|wallets}':
+    'Master Gas Wallet không đủ {coin} để cấp cho {0} ví',
+  'You can run the {0} eligible {0|wallet|wallets}, go back and select fewer, add {coin} to the Master Gas Wallet, or cancel.':
+    'Bạn có thể chạy {0} ví đủ điều kiện, quay lại để bớt ví, nạp thêm {coin} vào Master Gas Wallet, hoặc hủy.',
+  'Planned transactions': 'Giao dịch dự kiến',
+  'Show only the {0} {0|wallet|wallets} with issues': 'Chỉ hiện {0} ví có vấn đề',
+  '{0} amount': 'Số lượng {0}',
+  'Current {coin}': '{coin} hiện có',
+  '{coin} needed': '{coin} cần',
+  '{coin} to fund': '{coin} sẽ cấp',
+  'Estimated fee': 'Phí dự kiến',
+  'Check result': 'Kết quả kiểm tra',
+  'Skipped': 'Bỏ qua',
+  'Eligible': 'Đủ điều kiện',
+  'Back to edit': 'Quay lại chỉnh sửa',
+  'No eligible wallets': 'Không có ví nào đủ điều kiện',
+  'Continue with {0} {0|wallet|wallets}': 'Tiếp tục với {0} ví',
+  'Confirm test transactions': 'Xác nhận giao dịch thử nghiệm',
+  'Confirm transfer of real assets': 'Xác nhận chuyển tài sản thật',
+  'Not yet': 'Chưa chuyển',
+  'Transfer {0} from {1} on {2} to:': 'Chuyển {0} từ {1} trên {2} tới:',
+  'Blockchain transactions cannot be reversed. Compare this address with your original record of the destination wallet.':
+    'Giao dịch blockchain không thể đảo ngược. Hãy so địa chỉ này với ví đích ở nguồn gốc của bạn.',
+  'Type the last 6 characters of the address above': 'Gõ 6 ký tự cuối của địa chỉ trên',
+  'Reading balances': 'Đang đọc số dư',
+  'Checking wallets': 'Đang kiểm tra ví',
+  'Preview progress': 'Tiến độ tạo bản xem trước',
+
+  // ---------- Transaction and batch tables ----------
+  'Fund gas': 'Cấp gas',
+  'Transfer token': 'Chuyển token',
+  'Transfer {coin}': 'Chuyển {coin}',
+  'Signed, not broadcast': 'Đã ký, chưa phát',
+  'Rejected': 'Bị từ chối',
+  'Replaced': 'Bị thay thế',
+  'No transactions yet': 'Chưa có giao dịch nào',
+  'From': 'Từ',
+  'To': 'Đến',
+  'Gas fee ({coin})': 'Phí gas ({coin})',
+  'Action': 'Nội dung',
+  'Planned': 'Dự kiến',
+  'Wallets done': 'Ví thành công',
+  'Details': 'Chi tiết',
+
+  // ---------- Wallet picker ----------
+  'Search address or label': 'Tìm địa chỉ hoặc nhãn',
+  'Search wallets': 'Tìm ví',
+  'Only wallets with {0}': 'Chỉ ví có {0}',
+  'Wallets selected: {0}, {1} {2}': 'Đã chọn {0} ví, {1} {2}',
+  'Clear selection': 'Bỏ chọn',
+  '{0} balance': 'Số dư {0}',
+  'Select wallet {0}': 'Chọn ví {0}',
+  'Gas funding wallet': 'Ví cấp gas',
+  'Ready': 'Sẵn sàng',
+  'Key not loaded': 'Chưa nạp khóa',
+  'No wallet holds {0}': 'Không có ví nào đang giữ {0}',
+  'No wallets found': 'Không tìm thấy ví',
+
+  // ---------- Networks ----------
+  'Network': 'Mạng lưới',
+  'Test networks': 'Mạng thử nghiệm',
+  'Test network': 'Mạng thử nghiệm',
+  'Add network': 'Thêm mạng',
+  'chain ID {0}': 'chain ID {0}',
+  'Now using {0}': 'Đang dùng mạng {0}',
+  'Remove this network': 'Gỡ mạng này',
+  'Remove {0}?': 'Gỡ mạng {0}?',
+  'You can change the network after the running batch ends.': 'Đổi mạng được sau khi đợt giao dịch đang chạy kết thúc.',
+  'Part of the fee on this network is known only after a transaction is sent. The app keeps a margin for it, so a very small amount of {coin} stays in each emptied wallet.':
+    'Một phần phí trên mạng này chỉ biết chính xác sau khi gửi giao dịch. Ứng dụng chừa sẵn một khoản dự phòng nên mỗi ví được rút hết sẽ còn lại một lượng {coin} rất nhỏ.',
+  'The network and its RPC are removed from the app. Your wallets, their assets and the transaction history are not touched. You can add the network again at any time.':
+    'Mạng và RPC của nó bị gỡ khỏi ứng dụng. Ví, tài sản và lịch sử giao dịch không bị ảnh hưởng. Bạn có thể thêm lại mạng này bất cứ lúc nào.',
+  'Change the network on the Dashboard': 'Đổi mạng ở trang Dashboard',
+  'Selected network': 'Mạng đang chọn',
+  'This batch belongs to {0}': 'Đợt giao dịch này thuộc mạng {0}',
+  'Switch to {0}': 'Chuyển sang {0}',
+  'Select that network to see and continue it.': 'Hãy chọn mạng đó để xem và chạy tiếp.',
+  'Find a public network': 'Tìm mạng công khai',
+  'Search by name, coin or chain ID. The list comes with the app.': 'Tìm theo tên, coin hoặc chain ID. Danh sách này có sẵn trong ứng dụng.',
+  'For example Berachain, Unichain or 130': 'Ví dụ Berachain, Unichain hoặc 130',
+  'Already in the list': 'Đã có trong danh sách',
+  'No network found. Enter its RPC URL below.': 'Không tìm thấy mạng. Hãy nhập RPC URL của mạng ở bên dưới.',
+  'An https address. It sees your wallet addresses and transactions, never your private keys. Use the one from the official website of the network, or your own.':
+    'Một địa chỉ https. Máy chủ này thấy địa chỉ ví và giao dịch của bạn, không bao giờ thấy private key. Hãy dùng địa chỉ lấy từ trang chính thức của mạng, hoặc của riêng bạn.',
+  'This RPC serves {0}, which is already in the list.': 'RPC này là của mạng {0}, đã có trong danh sách.',
+  'Chain ID {0} is {1}': 'Chain ID {0} là {1}',
+  'Chain ID {0} is not in the list of public networks': 'Chain ID {0} không có trong danh sách mạng công khai',
+  'The current gas price is {0} gwei. Fees are worked out automatically.': 'Giá gas hiện tại là {0} gwei. Cách tính phí được nhận biết tự động.',
+  'Make sure you know this network and trust its RPC. The current gas price is {0} gwei.':
+    'Hãy chắc chắn bạn biết rõ mạng này và tin tưởng RPC của nó. Giá gas hiện tại là {0} gwei.',
+  'Network name': 'Tên mạng',
+  'Coin symbol': 'Ký hiệu coin',
+  'Block explorer (optional)': 'Block explorer (tùy chọn)',
+  'Used for the links to transactions and addresses.': 'Dùng cho đường link tới giao dịch và địa chỉ.',
+  'The public name of chain ID {0} is {1} ({2}).': 'Tên công khai của chain ID {0} là {1} ({2}).',
+  'This is a test network': 'Đây là mạng thử nghiệm',
+  'Turn on only when its coins have no value. Private keys that are publicly known are then accepted.':
+    'Chỉ bật khi coin của mạng không có giá trị. Khi đó ứng dụng chấp nhận cả private key đã bị công khai.',
+  'Add and use this network': 'Thêm và dùng mạng này',
+
+  // ---------- Dashboard ----------
+  'Import source wallets': 'Import ví nguồn',
+  'Paste a list of private keys or choose a TXT or CSV file.': 'Dán danh sách private key hoặc chọn file TXT, CSV.',
+  'Choose a Master Gas Wallet to fund gas': 'Chọn Master Gas Wallet để cấp gas',
+  'This wallet sends {coin} to the source wallets and gets the leftover {coin} back.':
+    'Ví này trả {coin} cho các ví nguồn và nhận lại {coin} dư.',
+  'Create an encrypted vault (optional)': 'Tạo kho mã hóa (tùy chọn)',
+  'Without it, private keys are gone when the app closes.': 'Không tạo thì private key mất khi tắt ứng dụng.',
+  'First-time setup': 'Thiết lập ban đầu',
+  'Done': 'Đã xong',
+  'Not done': 'Chưa làm',
+  'No tokens yet': 'Chưa có token nào',
+  'no price': 'chưa có giá',
+  'Balances updated: {0}': 'Số dư cập nhật: {0}',
+  'Could not connect to any RPC': 'Không kết nối được RPC nào',
+  'Open Settings': 'Mở Cài đặt',
+  'Check your Internet connection or add another RPC. The balances shown are old.':
+    'Kiểm tra Internet hoặc thêm RPC khác. Số dư đang hiện là số liệu cũ.',
+  'View and resume': 'Xem và tiếp tục',
+  'A batch was interrupted. Transactions already broadcast are checked against the blockchain and are not sent again.':
+    'Một đợt giao dịch bị gián đoạn. Các giao dịch đã phát được đối chiếu với blockchain, không bị gửi lại.',
+  'The last scan failed': 'Lần quét gần nhất bị lỗi',
+  'Total wallets': 'Tổng số ví',
+  '{0} {0|key|keys} in memory': '{0} khóa trong bộ nhớ',
+  'Total {coin}': 'Tổng {coin}',
+  'Test {coin}': '{coin} thử nghiệm',
+  'Total token value': 'Tổng giá trị token',
+  '{0} {0|token|tokens} without a price not included': 'Chưa tính {0} token không có giá',
+  'Token types': 'Số loại token',
+  'Pending transactions': 'Giao dịch đang chờ',
+  'Failed transactions': 'Giao dịch thất bại',
+  'Top tokens by value': 'Token giá trị cao nhất',
+  'Recent batches': 'Đợt giao dịch gần đây',
+  'View all': 'Xem tất cả',
+  'No batches yet': 'Chưa có đợt giao dịch nào',
+  'balance not read yet': 'chưa đọc số dư',
+  'Add the tokens to scan (optional)': 'Thêm token cần quét (tùy chọn)',
+  'Enter their contract addresses. Without them only {coin} is scanned.':
+    'Nhập contract address của token. Không nhập thì chỉ quét {coin}.',
+
+  // ---------- Wallets ----------
+  'Wallet {0}': 'Ví số {0}',
+  '{coin} balance not read yet': 'Chưa đọc được số dư {coin}',
+  'updated {0}': 'cập nhật {0}',
+  'Label saved': 'Đã lưu nhãn',
+  'Edit wallet label': 'Đổi nhãn ví',
+  'Save label': 'Lưu nhãn',
+  'Label': 'Nhãn',
+  'Labels are saved only on this computer.': 'Nhãn chỉ lưu trên máy này.',
+  'Delete {0} {0|wallet|wallets}?': 'Xóa {0} ví?',
+  'Keep': 'Giữ lại',
+  'Deleted {0} {0|wallet|wallets}': 'Đã xóa {0} ví',
+  'Delete {0} {0|wallet|wallets}': 'Xóa {0} ví',
+  'Addresses and private keys will be removed from the app, both in memory and in the encrypted vault.':
+    'Địa chỉ và private key trong bộ nhớ và trong kho mã hóa sẽ bị xóa khỏi ứng dụng.',
+  'Addresses and the private keys in memory will be removed from the app.':
+    'Địa chỉ và private key trong bộ nhớ sẽ bị xóa khỏi ứng dụng.',
+  'Assets on the blockchain do not change.': 'Tài sản trên blockchain không thay đổi.',
+  '{0} of these wallets still {0|holds|hold} assets.': '{0} ví trong số này vẫn còn tài sản.',
+  'Make sure you have a copy of the private keys somewhere else, because the app cannot restore them.':
+    'Hãy chắc chắn bạn còn bản sao private key ở nơi khác, vì ứng dụng không khôi phục lại được.',
+  'Exported wallets.csv': 'Đã xuất wallets.csv',
+  'Export CSV': 'Xuất CSV',
+  'Import wallets': 'Import ví',
+  'Load keys again': 'Nạp lại khóa',
+  '{0} {0|wallet has|wallets have} no private key in memory, so only {0|its balance|their balances} can be viewed.':
+    '{0} ví chưa có private key trong bộ nhớ nên chỉ xem được số dư.',
+  'You are in a temporary session. Keys are not kept after the app closes.':
+    'Bạn đang dùng phiên tạm, khóa không được lưu sau khi tắt ứng dụng.',
+  'No wallets yet': 'Chưa có ví nào',
+  'Paste a list of private keys or choose a TXT or CSV file. The app derives the addresses and checks for duplicates.':
+    'Dán danh sách private key hoặc chọn file TXT, CSV. Ứng dụng tự tạo địa chỉ và kiểm tra trùng lặp.',
+  'Holding {0} ({1} {1|wallet|wallets})': 'Đang giữ {0} ({1} ví)',
+  '{0} {0|wallet|wallets} selected': 'Đã chọn {0} ví',
+  'Refresh': 'Làm mới',
+  '{0} {0|address|addresses}': '{0} địa chỉ',
+  'Select all filtered wallets': 'Chọn tất cả ví đang lọc',
+  'No.': 'STT',
+  'Wallet address': 'Địa chỉ ví',
+  'Total USD': 'Tổng USD',
+  'Blockchain connection': 'Kết nối blockchain',
+  'Ready to sign': 'Sẵn sàng ký',
+  'View only': 'Chỉ xem',
+  'Balance read error': 'Lỗi đọc số dư',
+  'Not scanned': 'Chưa quét',
+  'View tokens in this wallet': 'Xem token trong ví',
+  'Edit label': 'Đổi nhãn',
+  'Delete wallet': 'Xóa ví',
+  'No wallets match the filter': 'Không có ví nào khớp bộ lọc',
+  'This wallet holds no {coin} and none of the tokens on your list':
+    'Ví này không có {coin} và không giữ token nào trong danh sách của bạn',
+  'Filter wallets': 'Lọc ví',
+  'All wallets': 'Mọi ví',
+  'Not read completely ({0} {0|wallet|wallets})': 'Chưa đọc đủ số dư ({0} ví)',
+
+  // ---------- Token portfolio ----------
+  'Added by you': 'Tự thêm',
+  'The name contains a link or a reward offer, which usually means a scam token':
+    'Tên chứa đường link hoặc lời mời nhận thưởng, thường là token lừa đảo',
+  'Suspicious': 'Đáng ngờ',
+  'Added {0}': 'Đã thêm {0}',
+  'Collapse': 'Thu gọn',
+  'Show wallets holding it': 'Xem ví đang giữ',
+  'Native coin': 'Coin gốc',
+  'Holders': 'Số ví giữ',
+  'Total balance': 'Tổng số dư',
+  'Price': 'Giá',
+  'USD value': 'Giá trị USD',
+  'Source: {0}, {1}': 'Nguồn: {0}, {1}',
+  'Removed {0}': 'Đã bỏ {0}',
+  'Exported portfolio.csv': 'Đã xuất portfolio.csv',
+  'Exported portfolio.xlsx': 'Đã xuất portfolio.xlsx',
+  '{0} in tokens and {1}{2} in {3} {3|wallet|wallets}': '{0} token và {1}{2} trong {3} ví',
+  'Test networks have no USD values.': 'Mạng thử nghiệm không quy đổi USD.',
+  'By token': 'Theo token',
+  'By wallet': 'Theo ví',
+  'Search wallet address, label or token': 'Tìm địa chỉ ví, nhãn hoặc token',
+  'Search symbol, name or contract': 'Tìm ký hiệu, tên hoặc contract',
+  'Search tokens': 'Tìm token',
+  'Filter tokens': 'Lọc token',
+  'Hidden tokens': 'Token đã ẩn',
+  '{0} {0|asset|assets}': '{0} loại tài sản',
+  'Import wallets first.': 'Hãy import ví trước.',
+  'Add tokens': 'Thêm token',
+  'Add {0} {0|token|tokens}': 'Thêm {0} token',
+  'Contract addresses': 'Contract address',
+  'One per line, {0} per network at most. Name, symbol and decimals are read from {1}, and then the balance of every wallet.':
+    'Mỗi dòng một contract, tối đa {0} cho mỗi mạng. Tên, ký hiệu và số thập phân được đọc từ {1}, sau đó đọc số dư của mọi ví.',
+  '{0} contracts are too many': '{0} contract là quá nhiều',
+  'Added {0} {0|token|tokens}': 'Đã thêm {0} token',
+  'Already on the list: {0}': 'Đã có trong danh sách: {0}',
+  '{0} {0|contract|contracts} could not be added': 'Không thêm được {0} contract',
+  'Scan this token again': 'Quét lại token này',
+  'Hide, and do not scan it': 'Ẩn và không quét token này',
+  '{0} is scanned again': '{0} được quét trở lại',
+  '{0} is hidden and is not scanned': 'Đã ẩn {0} và không quét nữa',
+  'Remove from the list': 'Bỏ khỏi danh sách',
+  'Nothing to show': 'Không có gì để hiện',
+  'Scan the balances, or add tokens by contract address.': 'Bấm Quét số dư, hoặc thêm token bằng contract address.',
+  'Nothing matches the search.': 'Không có gì khớp với nội dung tìm.',
+  'Only {coin} is scanned. Add the contracts of the tokens you want to see.':
+    'Hiện chỉ quét {coin}. Hãy thêm contract của những token bạn muốn xem.',
+  'A scan reads {coin} and the {0} {0|token|tokens} on your list, nothing else.':
+    'Mỗi lần quét chỉ đọc {coin} và {0} token trong danh sách của bạn, không đọc gì khác.',
+  'All scanned tokens': 'Mọi token được quét',
+  'Only with a balance': 'Chỉ token có số dư',
+
+  // ---------- Batch transfer ----------
+  'Full balance': 'Toàn bộ số dư',
+  'Transfers all of the token in each wallet.': 'Chuyển hết token trong từng ví.',
+  'Transfers all {coin} in each wallet, minus the gas fee. Source wallets end at 0.':
+    'Chuyển hết {coin} trong từng ví, chỉ trừ phí gas. Ví nguồn về 0.',
+  'Fixed amount': 'Số lượng cố định',
+  'Every wallet transfers the same amount.': 'Mỗi ví chuyển cùng một số lượng.',
+  'Every wallet transfers the same amount of {coin}, with the gas fee on top.':
+    'Mỗi ví chuyển cùng một số {coin}, phí gas tính thêm bên ngoài.',
+  'Only wallets above a minimum': 'Chỉ ví vượt mức tối thiểu',
+  'Transfers all of the token from wallets whose balance is above the minimum you set.':
+    'Chuyển hết token ở những ví có số dư lớn hơn mức bạn đặt.',
+  'Transfers all {coin} from wallets whose balance is above the minimum you set.':
+    'Chuyển hết {coin} ở những ví có số dư lớn hơn mức bạn đặt.',
+  'Transaction preview': 'Xem trước giao dịch',
+  'Choose {coin} or a token to continue': 'Chọn {coin} hoặc token để tiếp tục',
+  'Select at least one source wallet': 'Chọn ít nhất một ví nguồn',
+  'Enter a destination wallet to continue': 'Nhập ví đích để tiếp tục',
+  'Enter the {coin} amount': 'Nhập số lượng {coin}',
+  'Enter the token amount': 'Nhập số lượng token',
+  'Enter the minimum balance': 'Nhập mức số dư tối thiểu',
+  'Batch token transfer': 'Chuyển token hàng loạt',
+  'A batch is running. You can still create a preview, but you can run it only after that batch finishes.':
+    'Đang có một đợt giao dịch chạy. Bạn vẫn tạo được bản xem trước, nhưng chỉ chạy được sau khi đợt kia xong.',
+  '{coin} or token': '{coin} hoặc token',
+  'Asset to transfer': 'Loại tài sản cần chuyển',
+  'Choose {coin} or a token held by your wallets': 'Chọn {coin} hoặc token đang có trong ví',
+  '{coin}: {0} in {1} {1|wallet|wallets}': '{coin}: {0} trong {1} ví',
+  ' (suspicious)': ' (đáng ngờ)',
+  '{0}: {1} in {2} {2|wallet|wallets}{3}': '{0}: {1} trong {2} ví{3}',
+  'Or enter another contract': 'Hoặc nhập contract khác',
+  'Use': 'Dùng',
+  '{0}, {1} {1|decimal|decimals}, contract': '{0}, {1} số thập phân, contract',
+  'The native coin of {0}, not a wrapped token such as W{coin}.': 'Coin gốc của {0}, không phải token bọc như W{coin}.',
+  'This token name looks like a scam. Do not open any link in a token name.':
+    'Tên token có dấu hiệu lừa đảo. Không truy cập đường link trong tên token.',
+  'Choose {coin} or a token to see the wallets holding it': 'Chọn {coin} hoặc token để xem các ví đang giữ',
+  'Destination and amount': 'Ví đích và số lượng',
+  'Paste the address, then compare all of it, not just the first and last few characters.':
+    'Dán địa chỉ rồi so lại toàn bộ, không chỉ vài ký tự đầu và cuối.',
+  'Transfer mode': 'Chế độ chuyển',
+  'Amount per wallet{0}': 'Số lượng mỗi ví{0}',
+  'For example 0.01': 'Ví dụ 0.01',
+  'For example 12.5': 'Ví dụ 12.5',
+  'Minimum balance{0}': 'Số dư tối thiểu{0}',
+  'For example 0.001': 'Ví dụ 0.001',
+  'For example 10': 'Ví dụ 10',
+  'Each wallet pays its own fee in {coin}. The Master Gas Wallet is not needed, and there is no gas funding or sweep.':
+    'Mỗi ví tự trả phí bằng {coin} của chính nó. Không cần Master Gas Wallet, không cấp gas và không thu hồi.',
+  'The Master Gas Wallet is selected as a source wallet. After this transfer it may have no {coin} left to fund gas.':
+    'Master Gas Wallet đang được chọn làm ví nguồn. Chuyển đi thì Master Gas Wallet có thể không còn {coin} để cấp gas.',
+  'Set up': 'Cấu hình',
+  'No Master Gas Wallet is set, so {coin} cannot be funded automatically.':
+    'Chưa có Master Gas Wallet nên không tự cấp được {coin}.',
+  'Fund {coin} automatically for wallets short of gas': 'Tự cấp {coin} cho ví thiếu gas',
+  'Funds only the missing amount plus the buffer.': 'Chỉ cấp đúng phần còn thiếu cộng dự phòng.',
+  'Sweep leftover {coin} back to the Master Gas Wallet automatically': 'Tự thu hồi {coin} dư về Master Gas Wallet',
+  'This includes {coin} the source wallets already held.': 'Thu hồi cả {coin} vốn có sẵn trong ví nguồn.',
+  'Wallets processed in parallel': 'Số ví xử lý song song',
+  'Preview {0} {0|wallet|wallets}': 'Xem trước {0} ví',
+  'This step only reads data from {0}. No transaction is sent.':
+    'Bước này chỉ đọc dữ liệu từ {0}, chưa gửi giao dịch nào.',
+
+  // ---------- Gas Manager ----------
+  'The Master Gas Wallet is set': 'Đã đặt Master Gas Wallet',
+  'Set Master Gas Wallet': 'Đặt Master Gas Wallet',
+  'Use as Master Gas Wallet': 'Đặt làm Master Gas Wallet',
+  'Enter a private key': 'Nhập private key',
+  'Enter a seed phrase': 'Nhập seed phrase',
+  'Seed phrase of the Master Gas Wallet': 'Seed phrase của Master Gas Wallet',
+  '12 to 24 English words. The phrase is not saved, only the private key of the one wallet you choose.':
+    '12 đến 24 từ tiếng Anh. Seed phrase không được lưu, chỉ lưu private key của đúng một ví bạn chọn.',
+  'Account number': 'Số thứ tự account',
+  'Account 1 is the first wallet, as in MetaMask. Only this one wallet is used.':
+    'Account 1 là ví đầu tiên, giống MetaMask. Chỉ dùng đúng một ví này.',
+  'Show address': 'Xem địa chỉ',
+  'Is this your Master Gas Wallet?': 'Đây có đúng là Master Gas Wallet của bạn?',
+  'Choose an imported wallet': 'Chọn ví đã import',
+  'Private key of the Master Gas Wallet': 'Private key của Master Gas Wallet',
+  'The key is encrypted with your vault password and saved on this computer.':
+    'Khóa được mã hóa bằng mật khẩu kho rồi lưu trên máy này.',
+  'The key stays in memory only and is gone when the app closes.': 'Khóa chỉ nằm trong bộ nhớ và mất khi tắt ứng dụng.',
+  'Use a separate wallet with just enough {coin} for gas. Do not use a wallet that holds large assets.':
+    'Nên dùng một ví riêng và chỉ nạp lượng {coin} đủ trả gas. Không dùng ví chứa tài sản lớn.',
+  'Change wallet': 'Đổi ví',
+  'Master Gas Wallet removed': 'Đã gỡ Master Gas Wallet',
+  'Remove': 'Gỡ',
+  '{coin} balance': 'Số dư {coin}',
+  'Current gas price': 'Giá gas hiện tại',
+  'Fee for one token transfer': 'Phí một lần chuyển token',
+  '{coin}, based on 65,000 gas. The preview shows the real figure.':
+    '{coin}, tính theo 65.000 gas. Con số thật nằm ở bản xem trước.',
+  'The key of the Master Gas Wallet is not in memory. Click Change wallet to enter it again.':
+    'Khóa của Master Gas Wallet không có trong bộ nhớ. Bấm Đổi ví để nhập lại.',
+  'The balance of the Master Gas Wallet is not above the reserve, so it cannot fund gas yet. Add more {coin}.':
+    'Số dư Master Gas Wallet không cao hơn mức dự trữ nên chưa cấp được gas. Hãy nạp thêm {coin}.',
+  'The Master Gas Wallet funds {coin} to source wallets that are short of gas and gets the leftover {coin} back after the token transfer.':
+    'Master Gas Wallet cấp {coin} cho các ví nguồn thiếu gas và nhận lại {coin} dư sau khi chuyển token xong.',
+  'Gas funding and sweep': 'Cấp gas và thu hồi',
+  'The default when you create a new batch.': 'Giá trị mặc định khi tạo đợt mới.',
+  'Sweep even when the token transfer fails': 'Thu hồi cả khi chuyển token thất bại',
+  'When on, retrying a failed wallet needs gas funding again.': 'Bật thì muốn thử lại ví lỗi sẽ phải cấp gas lần nữa.',
+  'Minimum {coin} kept in Master Gas Wallet': 'Mức {coin} tối thiểu giữ lại ở Master Gas Wallet',
+  'Gas funding never takes the Master Gas Wallet below this level.':
+    'Không bao giờ cấp gas làm Master Gas Wallet xuống dưới mức này.',
+  '{coin} buffer': 'Dự phòng {coin}',
+  'Added to the {coin} needed': 'Cộng vào lượng {coin} cần',
+  'Gas limit buffer': 'Dự phòng gas limit',
+  'Added to the estimated gas': 'Cộng vào gas ước tính',
+  'Gas price vs. network': 'Giá gas so với mạng',
+  '100 means unchanged': '100 là giữ nguyên',
+  'Minimum gas price (gwei)': 'Giá gas tối thiểu (gwei)',
+  'Maximum gas price (gwei)': 'Giá gas tối đa (gwei)',
+  'Above this, the app stops and does not send': 'Vượt mức này thì dừng, không gửi',
+  'Sweep {coin} from source wallets': 'Thu hồi {coin} từ ví nguồn',
+  'Set Master Gas Wallet first': 'Cần đặt Master Gas Wallet trước',
+  'Select wallets to sweep': 'Chọn ví để thu hồi',
+  '{coin} sweep preview': 'Xem trước thu hồi {coin}',
+  'Master Gas Wallet is ready': 'Master Gas Wallet sẵn sàng',
+  'Gas funding and sweep history': 'Lịch sử cấp gas và thu hồi',
+  'Sweep': 'Thu hồi',
+
+  // ---------- History ----------
+  'Exported transactions.csv': 'Đã xuất transactions.csv',
+  'By batch': 'Theo đợt',
+  'Single transactions': 'Từng giao dịch',
+  'Search address, hash or token': 'Tìm địa chỉ, hash hoặc token',
+  'Search transactions': 'Tìm giao dịch',
+  'Transaction type': 'Loại giao dịch',
+  'All types': 'Mọi loại',
+  'Transfer token, {coin}': 'Chuyển token, {coin}',
+  'All statuses': 'Mọi trạng thái',
+  'History': 'Lịch sử',
+
+  // ---------- Settings ----------
+  'Saved in the encrypted vault': 'Lưu trong kho mã hóa',
+  'In memory only': 'Chỉ trong bộ nhớ',
+  'From the .env file': 'Từ file .env',
+  'Network and RPC': 'Mạng và RPC',
+  'Test network, tokens have no real value.': 'Mạng thử nghiệm, token không có giá trị thật.',
+  'Transactions use real assets.': 'Giao dịch dùng tài sản thật.',
+  'Network changed': 'Đã đổi mạng',
+  'Limit per RPC': 'Giới hạn mỗi RPC',
+  'requests/second': 'yêu cầu/giây',
+  'RPC timeout': 'Chờ RPC tối đa',
+  'milliseconds': 'mili giây',
+  'Fall back to public RPCs when your own RPCs fail': 'Dùng thêm RPC công khai khi RPC riêng lỗi',
+  'When off, only your own RPCs are used. If you have none, the app still uses public RPCs.':
+    'Tắt thì chỉ dùng RPC riêng. Nếu chưa có RPC riêng, ứng dụng vẫn dùng RPC công khai.',
+  'Your own RPCs for {0}': 'RPC riêng cho {0}',
+  '{0} {0|RPC|RPCs} of your own set ({1}). URLs are not shown because they may contain an API key. A new list replaces the old one.':
+    'Đang có {0} RPC riêng ({1}). URL không hiện lại vì có thể chứa API key. Nhập danh sách mới sẽ thay thế danh sách cũ.',
+  'One https URL per line, 10 at most. The first URL is preferred.':
+    'Mỗi dòng một URL https, tối đa 10. URL đầu tiên được ưu tiên.',
+  'Saved {0} {0|RPC|RPCs}': 'Đã lưu {0} RPC',
+  'Save RPCs': 'Lưu RPC',
+  'Your own RPCs were deleted': 'Đã xóa RPC riêng',
+  'Delete my RPCs': 'Xóa RPC riêng',
+  'Check again': 'Kiểm tra lại',
+  'Latency': 'Độ trễ',
+  'Your own': 'RPC riêng',
+  'Public': 'Công khai',
+  'Working': 'Hoạt động',
+  'Last checked: {0}. RPCs with the wrong chain ID are excluded.':
+    'Kiểm tra lần cuối: {0}. RPC sai chain ID sẽ bị loại.',
+  'Batch transactions': 'Giao dịch hàng loạt',
+  'Parallel wallets': 'Số ví song song',
+  'Lower this if the RPC reports a rate limit': 'Giảm xuống nếu RPC báo quá giới hạn',
+  'Confirmation blocks': 'Số block xác nhận',
+  'Confirmation wait': 'Chờ xác nhận',
+  'seconds': 'giây',
+  'After this it stays Pending and is tracked in the background': 'Quá thời gian thì giữ Pending và theo dõi nền',
+  'Automatic balance refresh': 'Tự làm mới số dư',
+  'Interval': 'Chu kỳ',
+  'Off': 'Tắt',
+  'Every minute': 'Mỗi 1 phút',
+  'Every 5 minutes': 'Mỗi 5 phút',
+  'Every 15 minutes': 'Mỗi 15 phút',
+  'Every hour': 'Mỗi 1 giờ',
+  'Create encrypted vault': 'Tạo kho mã hóa',
+  'Create vault': 'Tạo kho',
+  'Encrypted vault created': 'Đã tạo kho mã hóa',
+  'Change vault password': 'Đổi mật khẩu kho',
+  'Change password': 'Đổi mật khẩu',
+  'Password changed': 'Đã đổi mật khẩu',
+  'Delete vault': 'Xóa kho',
+  'Vault deleted, keys remain in memory only': 'Đã xóa kho, khóa chỉ còn trong bộ nhớ',
+  'The password cannot be recovered': 'Không khôi phục được mật khẩu',
+  'The encrypted copy on disk is deleted. Keys keep working until you lock the wallets or close the app.':
+    'Bản mã hóa trên ổ cứng bị xóa. Khóa vẫn dùng được tới khi bạn khóa ví hoặc tắt ứng dụng.',
+  'Current password': 'Mật khẩu hiện tại',
+  'New password': 'Mật khẩu mới',
+  'At least {0} characters. A long sentence you can remember is better than a short complex string.':
+    'Ít nhất {0} ký tự. Một câu dài dễ nhớ tốt hơn chuỗi ngắn phức tạp.',
+  'Repeat password': 'Nhập lại mật khẩu',
+  'The two passwords do not match': 'Hai mật khẩu chưa giống nhau',
+  'Security': 'Bảo mật',
+  'Encrypted vault in use': 'Đang dùng kho mã hóa',
+  'Temporary session': 'Phiên tạm',
+  'Private keys stay in memory only and are gone when the app closes. Create an encrypted vault if you want to use the same wallets next time.':
+    'Private key chỉ nằm trong bộ nhớ và mất khi tắt ứng dụng. Tạo kho mã hóa nếu bạn muốn dùng lại danh sách ví lần sau.',
+  'Auto-lock when idle': 'Tự khóa khi không thao tác',
+  'minutes': 'phút',
+  'Paused while transactions are running': 'Tạm hoãn khi đang chạy giao dịch',
+  'Gas price, gas buffer and the Master Gas Wallet reserve are on the {0} page.':
+    'Giá gas, gas buffer và mức dự trữ của Master Gas Wallet nằm ở trang {0}.',
+  'Private keys and your own RPCs are encrypted with AES-256-GCM and saved on this computer. If you forget the password, the only way back is to import again from your own copy.':
+    'Private key và RPC riêng được mã hóa bằng AES-256-GCM rồi lưu trên máy này. Quên mật khẩu thì chỉ còn cách import lại từ bản sao của bạn.',
+  'Private keys and your own RPCs are encrypted on this computer. You enter the password each time you open the app.':
+    'Private key và RPC riêng được mã hóa trên máy này. Mỗi lần mở ứng dụng cần nhập mật khẩu.',
+
+  // ---------- Web version ----------
+  'v{0}, runs in your browser':
+    'v{0}, chạy trong trình duyệt',
+  'Allow networks of your own?':
+    'Cho phép mạng tự thêm?',
+  'Allow and reload the page':
+    'Cho phép và tải lại trang',
+  'For your protection, this page can contact only a fixed list of blockchain, token and price servers. The networks on the Dashboard all work that way.':
+    'Để bảo vệ bạn, trang này chỉ liên hệ được với một danh sách cố định gồm các máy chủ blockchain, token và giá. Các mạng có sẵn ở Dashboard đều chạy theo cách đó.',
+  'A network of your own needs a server that is not on that list, so the page must be allowed to contact any https address. The fixed list is one of the barriers against stolen keys: allow this only if you need another network. You can turn it off again in Settings.':
+    'Mạng tự thêm cần một máy chủ nằm ngoài danh sách đó, nên trang phải được phép liên hệ với mọi địa chỉ https. Danh sách cố định là một trong các lớp chống lộ khóa: chỉ cho phép khi bạn thật sự cần mạng khác. Bạn có thể tắt lại trong Cài đặt.',
+  'The page reloads, and your private keys are in memory only. Import them again afterwards, or create an encrypted vault first.':
+    'Trang sẽ tải lại, mà private key của bạn chỉ nằm trong bộ nhớ. Hãy import lại sau đó, hoặc tạo kho mã hóa trước.',
+  'The page reloads. Enter your vault password again afterwards.':
+    'Trang sẽ tải lại. Sau đó hãy nhập lại mật khẩu kho.',
+  'An https address that accepts requests from web pages. It sees your wallet addresses and transactions, never your private keys. Use the one from the official website of the network, or your own.':
+    'Một địa chỉ https chấp nhận yêu cầu từ trang web. Máy chủ này thấy địa chỉ ví và giao dịch của bạn, không bao giờ thấy private key. Hãy dùng địa chỉ lấy từ trang chính thức của mạng, hoặc của riêng bạn.',
+  'Turn off and reload':
+    'Tắt và tải lại',
+  'Your own networks and RPCs are allowed, so this page may contact any https address. Turn this off to go back to the fixed list of servers. Networks you added are kept and hidden.':
+    'Mạng và RPC tự thêm đang được cho phép, nên trang này liên hệ được với mọi địa chỉ https. Tắt đi để quay về danh sách máy chủ cố định. Các mạng bạn đã thêm vẫn được giữ và tạm ẩn.',
+  'The web version could not start':
+    'Không mở được bản web',
+  'This tool is already open in another tab':
+    'Công cụ đang mở ở một tab khác',
+  'Only one tab can use your wallets at a time, so two batches can never clash. Use the other tab, or close it and try again.':
+    'Mỗi lần chỉ một tab được dùng ví của bạn, để hai đợt giao dịch không bao giờ chồng lên nhau. Hãy dùng tab kia, hoặc đóng nó rồi thử lại.',
+  'This browser does not allow the page to save data. Private windows often block it. Use a normal window in an up-to-date Chrome, Edge, Firefox or Safari.':
+    'Trình duyệt này không cho trang lưu dữ liệu. Cửa sổ ẩn danh thường chặn việc này. Hãy dùng cửa sổ thường trên Chrome, Edge, Firefox hoặc Safari bản mới.',
+  'Your saved data could not be opened. Nothing was deleted. Details: {0}':
+    'Không mở được dữ liệu đã lưu. Không có gì bị xóa. Chi tiết: {0}',
+  'Try again':
+    'Thử lại',
+  'Keep this tab open until the batch is done. If it closes, open the page again, load the keys and click Resume.':
+    'Giữ tab này mở cho tới khi đợt chạy xong. Nếu lỡ đóng, hãy mở lại trang, nạp lại khóa rồi bấm Resume.',
+  'The keys will be encrypted with your vault password and saved in this browser.':
+    'Khóa sẽ được mã hóa bằng mật khẩu kho rồi lưu trong trình duyệt này.',
+  'The keys stay in memory only and are gone when you close or reload this tab. To save them, create an encrypted vault in Settings.':
+    'Khóa chỉ nằm trong bộ nhớ và mất khi đóng hoặc tải lại tab này. Muốn lưu lại, hãy tạo kho mã hóa trong Cài đặt.',
+  'The key is encrypted with your vault password and saved in this browser.':
+    'Khóa được mã hóa bằng mật khẩu kho rồi lưu trong trình duyệt này.',
+  'The key stays in memory only and is gone when you close or reload this tab.':
+    'Khóa chỉ nằm trong bộ nhớ và mất khi đóng hoặc tải lại tab này.',
+  'Without it, private keys are gone when you close or reload this tab.':
+    'Nếu không tạo, private key sẽ mất khi đóng hoặc tải lại tab này.',
+  'You are in a temporary session. Keys are gone when you close or reload this tab.':
+    'Bạn đang ở phiên tạm. Khóa sẽ mất khi đóng hoặc tải lại tab này.',
+  'Labels are saved only in this browser.':
+    'Nhãn chỉ lưu trong trình duyệt này.',
+  'The encrypted copy in this browser is deleted. Keys keep working until you lock the wallets, or close or reload this tab.':
+    'Bản mã hóa trong trình duyệt này bị xóa. Khóa vẫn dùng được tới khi bạn khóa ví, hoặc đóng hay tải lại tab này.',
+  'Private keys stay in memory only and are gone when you close or reload this tab. Create an encrypted vault if you want to use the same wallets next time.':
+    'Private key chỉ nằm trong bộ nhớ và mất khi đóng hoặc tải lại tab này. Tạo kho mã hóa nếu bạn muốn dùng lại danh sách ví lần sau.',
+  'Private keys never leave this browser. Only the wallet addresses are sent to the RPC to read balances.':
+    'Private key không bao giờ rời trình duyệt này. Chỉ địa chỉ ví được gửi tới RPC để đọc số dư.',
+  'Transactions use real assets and cannot be reversed. Try one wallet with a small amount first. Enter private keys and seed phrases only at bulk-evm-wallet-manager.pages.dev.':
+    'Giao dịch dùng tài sản thật và không thể đảo ngược. Hãy thử trước một ví với số tiền nhỏ. Chỉ nhập private key và seed phrase tại bulk-evm-wallet-manager.pages.dev.',
+  'Deleting the vault removes every private key saved in this browser. Do this only if you have a copy of your private keys somewhere else.':
+    'Xóa kho sẽ xóa mọi private key đã lưu trong trình duyệt này. Chỉ làm khi bạn còn bản sao private key ở nơi khác.',
+  'Private keys and your own RPCs are encrypted with AES-256-GCM and saved in this browser. If you forget the password or clear the browser data, the only way back is to import again from your own copy.':
+    'Private key và RPC riêng được mã hóa bằng AES-256-GCM rồi lưu trong trình duyệt này. Quên mật khẩu hoặc xóa dữ liệu trình duyệt thì chỉ còn cách import lại từ bản sao của bạn.',
+  'Private keys and your own RPCs are encrypted in this browser. You enter the password each time you open this page. Clearing the browser data deletes the vault, so keep your own copy of the keys.':
+    'Private key và RPC riêng được mã hóa trong trình duyệt này. Mỗi lần mở trang cần nhập mật khẩu. Xóa dữ liệu trình duyệt là mất kho, nên hãy giữ bản sao khóa của riêng bạn.',
+};

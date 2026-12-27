@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- No scripts, forms or outside resources. Only the web version in /app/ may ask for a private key or seed phrase, this page cannot. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="referrer" content="no-referrer" />
+    <title>EVM Bulk Wallet Manager: collect tokens from thousands of wallets into one</title>
+    <meta name="description" content="Free, open-source app that manages very long wallet lists on Ethereum, BNB Smart Chain, Base, Arbitrum and other EVM networks: balances, batch transfers, gas funding and sweep." />
+    <link rel="canonical" href="https://bulk-evm-wallet-manager.pages.dev/" />
+    <link rel="alternate" hreflang="en" href="https://bulk-evm-wallet-manager.pages.dev/" />
+    <link rel="alternate" hreflang="vi" href="https://bulk-evm-wallet-manager.pages.dev/vi/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="EVM Bulk Wallet Manager" />
+    <meta property="og:description" content="Collect tokens from thousands of wallets into one, on any EVM network. Free, open source, runs in your browser or on your own Windows computer." />
+    <meta property="og:url" content="https://bulk-evm-wallet-manager.pages.dev/" />
+    <meta property="og:image" content="https://bulk-evm-wallet-manager.pages.dev/img/social.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="wrap top">
+      <a class="brand" href="./"><img src="icon.svg" alt="" width="32" height="32" />EVM Bulk Wallet Manager</a>
+      <nav aria-label="Main">
+        <a href="#batch">How it works</a>
+        <a href="#networks">Networks</a>
+        <a href="#install">Install</a>
+        <a href="#risks">Risks</a>
+        <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager">GitHub</a>
+        <a class="lang" href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="wrap hero">
+        <h1>Collect tokens from thousands of wallets into one</h1>
+        <p class="lead">A free app for Ethereum, BNB Smart Chain, Base, Arbitrum One and other EVM networks. It gives each wallet the coins it needs for gas, sends the tokens, then brings the leftover coins back. It reads only the coin and the tokens on your list, so long wallet lists stay quick.</p>
+        <div class="actions">
+          <a class="button main" href="https://bulk-evm-wallet-manager.pages.dev/app/">Open the web version</a>
+          <a class="button" href="https://github.com/antoniogfht/bulk-evm-wallet-manager/archive/refs/heads/main.zip">Download for Windows</a>
+          <a class="button" href="https://github.com/antoniogfht/bulk-evm-wallet-manager">View the source code</a>
+        </div>
+        <p class="small">Both versions work with real networks and real assets. For tens of thousands of wallets, use the Windows app. The Windows app also has a demo and test networks, and needs Windows 11 and Node.js 24 or later. MIT License. Not audited by an independent security firm.</p>
+      </div>
+
+      <figure class="wrap">
+        <img src="img/batch.png" width="1280" height="800" alt="A finished batch in the app, with the gas funding, token transfer and BNB sweep of each wallet." fetchpriority="high" />
+        <figcaption>A finished batch in the web version, on a simulated chain with a test token.</figcaption>
+      </figure>
+
+      <section class="wrap" id="batch">
+        <div class="intro">
+          <h2>One batch, wallet by wallet</h2>
+          <p>Sending a token costs a fee in the coin of the network, such as BNB or ETH, and most wallets that only hold tokens have none. The app solves this with one separate wallet that pays for gas, the Master Gas Wallet.</p>
+        </div>
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th scope="col">Source wallet</th>
+              <th scope="col">BNB at the start</th>
+              <th scope="col"><span class="step">1</span>BNB funded</th>
+              <th scope="col"><span class="step">2</span>DUSD sent</th>
+              <th scope="col"><span class="step">3</span>BNB swept back</th>
+              <th scope="col">BNB left</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">0x486b…9Db8</th>
+              <td data-label="BNB at the start">0</td>
+              <td data-label="1. BNB funded">0.00010471</td>
+              <td data-label="2. DUSD sent">128.391</td>
+              <td data-label="3. BNB swept back">0.00004907</td>
+              <td data-label="BNB left"><span class="zero">0</span></td>
+            </tr>
+            <tr>
+              <th scope="row">0x8b88…85c4</th>
+              <td data-label="BNB at the start">0</td>
+              <td data-label="1. BNB funded">0.00007874</td>
+              <td data-label="2. DUSD sent">588.166</td>
+              <td data-label="3. BNB swept back">0.000015</td>
+              <td data-label="BNB left"><span class="zero">0</span></td>
+            </tr>
+            <tr>
+              <th scope="row">0x5c5C…01a2</th>
+              <td data-label="BNB at the start">0.00277777</td>
+              <td data-label="1. BNB funded"><span class="none">not needed</span></td>
+              <td data-label="2. DUSD sent">473.572</td>
+              <td data-label="3. BNB swept back">0.00272214</td>
+              <td data-label="BNB left"><span class="zero">0</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="small under">Three wallets from a batch on a simulated chain, where DUSD is a test token. BNB at the start plus BNB funded, minus BNB swept back, is the network fee.</p>
+        <ol class="steps">
+          <li>
+            <h3><span class="step">1</span>Fund gas</h3>
+            <p>The Master Gas Wallet sends each wallet only the coins it is missing. Wallets that have enough are not funded.</p>
+          </li>
+          <li>
+            <h3><span class="step">2</span>Send the tokens</h3>
+            <p>Each wallet sends its tokens to the destination: the full balance, a fixed amount, or only from wallets above a minimum.</p>
+          </li>
+          <li>
+            <h3><span class="step">3</span>Sweep the rest</h3>
+            <p>All leftover coins go to the Master Gas Wallet, including coins the wallet already held. You can turn this off for a batch.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap split">
+        <div class="stack">
+          <h2>You see everything before it is sent</h2>
+          <p>The preview lists every wallet, the amount, the fee and the BNB to fund. Wallets that cannot take part are shown with the reason.</p>
+          <p>Nothing goes to the blockchain until you type the last 6 characters of the destination address.</p>
+        </div>
+        <figure>
+          <img src="img/preview.png" width="1280" height="800" loading="lazy" alt="The preview of a batch: total amount, destination, gas costs and a table of planned transactions." />
+          <figcaption>The preview of the same batch, before confirmation.</figcaption>
+        </figure>
+      </section>
+
+      <section class="wrap split" id="networks">
+        <div class="stack">
+          <h2>You choose the network</h2>
+          <p>Thirteen networks are built in: BNB Smart Chain, Ethereum, Base, Arbitrum One, OP Mainnet, Polygon, Avalanche, opBNB, Linea, Scroll, Gnosis, Celo and Sonic.</p>
+          <p>Any other EVM network can be added by its RPC address. The app finds out how that network charges fees, and refuses it if the fees cannot be predicted.</p>
+          <p>On Base, OP Mainnet, opBNB, Scroll and Arbitrum One, a tiny amount stays in each wallet after the sweep, because part of the fee is known only after sending.</p>
+        </div>
+        <figure>
+          <img src="img/portfolio.png" width="1280" height="800" loading="lazy" alt="The Token portfolio page with the balance of the coin and of one token." />
+          <figcaption>The Token portfolio on a simulated chain. The Windows app also has two test networks.</figcaption>
+        </figure>
+      </section>
+
+      <section class="wrap split">
+        <h2>What else it does</h2>
+        <dl class="facts">
+          <div>
+            <dt>Imports up to 100,000 wallets at once</dt>
+            <dd>Paste private keys or seed phrases, or load a TXT or CSV file. The app derives the addresses and finds duplicates.</dd>
+          </div>
+          <div>
+            <dt>Reads only what you need</dt>
+            <dd>The coin, 36 built-in tokens on 13 networks (mostly stablecoins) and the contracts you add. It does not search for other tokens.</dd>
+          </div>
+          <div>
+            <dt>Collects coins too</dt>
+            <dd>Send BNB, ETH or another coin from many wallets to any destination in a single batch.</dd>
+          </div>
+          <div>
+            <dt>Recovers after a crash</dt>
+            <dd>It checks the blockchain first and continues only when you click Resume, so a finished transfer is not sent again.</dd>
+          </div>
+          <div>
+            <dt>Keeps a history</dt>
+            <dd>Every transaction with a link to the block explorer, and export to CSV or Excel.</dd>
+          </div>
+          <div>
+            <dt>Speaks English and Vietnamese</dt>
+            <dd>Switch at any time, even while a batch is running.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="wrap split" id="install">
+        <div class="stack">
+          <h2>Install on Windows</h2>
+          <p>The first start installs its libraries and takes about a minute.</p>
+        </div>
+        <ol class="numbered">
+          <li>
+            <div>
+              <h3>Install Node.js 24 or later</h3>
+              <p>Get it from <a href="https://nodejs.org">nodejs.org</a>, or run this in Terminal:</p>
+              <pre><code>winget install OpenJS.NodeJS.LTS</code></pre>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Get the source code</h3>
+              <p><a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/archive/refs/heads/main.zip">Download the ZIP</a> and unpack it, or use Git:</p>
+              <pre><code>git clone https://github.com/antoniogfht/bulk-evm-wallet-manager.git</code></pre>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Try the demo with <code>DEMO.bat</code></h3>
+              <p>It starts a simulated chain on your computer with sample wallets and no real money. If Windows shows a SmartScreen warning, open the <code>.bat</code> file in Notepad first. It is a short text file that starts Node.js.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Open the app with <code>START.bat</code></h3>
+              <p>Your browser opens <code>http://localhost:3200</code>. Closing the tab does not stop the app, <code>STOP.bat</code> does.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wrap split" id="risks">
+        <h2>Read this before you use real money</h2>
+        <div class="stack">
+          <ul class="plain">
+            <li><strong>Transactions cannot be reversed.</strong> You use the app at your own risk, and it comes with no warranty.</li>
+            <li><strong>The code has not been audited</strong> by an independent security firm. The tests run on a simulated chain and on local copies of the 13 built-in networks, not with real money.</li>
+            <li><strong>These are hot wallets.</strong> Malware on your computer can defeat the app's protection. Keep large assets in a hardware wallet.</li>
+            <li><strong>Start small.</strong> Try one wallet with a small amount first, on every network that is new to you. In the Windows app, you can practise with the demo and a test network before that.</li>
+          </ul>
+          <p>Please read the <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/blob/main/DISCLAIMER.md">disclaimer</a>, the <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/blob/main/SECURITY.md">security model</a> and the <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager#known-limitations">known limitations</a>.</p>
+        </div>
+      </section>
+
+      <section class="wrap split" id="privacy">
+        <h2>What stays on your computer, and what does not</h2>
+        <dl class="facts">
+          <div>
+            <dt>Stays</dt>
+            <dd>Your private keys, in the Windows app and in the web version. They are held in memory and used only to sign. They are written to disk only if you create the encrypted vault.</dd>
+          </div>
+          <div>
+            <dt>Leaves</dt>
+            <dd>Wallet addresses and signed transactions go to nodes of the network you selected. Price services receive the contracts of the tokens your wallets hold. All of them can see your IP address.</dd>
+          </div>
+          <div>
+            <dt>What the project collects</dt>
+            <dd>Nothing. There is no server, no account and no analytics. The full list of services is in <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/blob/main/PRIVACY.md">PRIVACY.md</a>.</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="wrap split" id="official">
+        <h2>Check that you have the real one</h2>
+        <div class="stack">
+          <div class="notice">
+            <p><strong>The address of the web version is bulk-evm-wallet-manager.pages.dev/app/.</strong> Check it in the address bar before you enter a private key or seed phrase. Any other site, and any person, that asks for them is trying to steal from you. The app never saves a seed phrase.</p>
+          </div>
+          <p>The only source of the app is <a href="https://github.com/antoniogfht/bulk-evm-wallet-manager">github.com/antoniogfht/bulk-evm-wallet-manager</a>. The address of the web version is written there, in the README.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <ul>
+          <li><a href="https://github.com/antoniogfht/bulk-evm-wallet-manager#readme">Documentation</a></li>
+          <li><a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/issues">Report a problem</a></li>
+          <li><a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/blob/main/LICENSE">MIT License</a></li>
+          <li><a href="https://github.com/antoniogfht/bulk-evm-wallet-manager/blob/main/CHANGELOG.md">Changelog</a></li>
+        </ul>
+        <p>Nothing here is financial, investment, legal or tax advice. Ethereum, BNB Smart Chain, Base and other names belong to their owners. This project is independent and is not affiliated with or endorsed by them.</p>
+      </div>
+    </footer>
+  </body>
+</html>
