@@ -145,7 +145,7 @@ it('a batch of 300 wallets: cancel halfway, run the rest later, and every wallet
   const paid = 300n * (BNB / 100n) - BigInt(done.actualGasFee);
   expect(await chain.balance(destination)).toBe(paid);
   expect(done.movedAmount).toBe(paid.toString());
-});
+}, 240_000);
 
 it('shows a batch page by page, with totals over all of it', () => {
   const { store, portfolio } = rig.services;

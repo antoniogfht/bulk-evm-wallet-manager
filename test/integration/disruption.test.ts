@@ -67,8 +67,14 @@ describe('gas price changes', () => {
 
   it('a price that doubles after funding: funds the difference and finishes', async () => {
     let price = GWEI;
+    let funded = 0;
     proxy.intercept = (c) => {
-      if (isSend(c)) price = 2n * GWEI;
+      if (isSend(c)) {
+        price = 2n * GWEI;
+        funded ||= Date.now();
+      }
+      // The app reuses a gas price for a moment. The funding is confirmed only after that, as on a real network.
+      if (c.method === 'eth_getTransactionReceipt' && Date.now() - funded < 200) return { result: null };
       return c.method === 'eth_gasPrice' ? { result: `0x${price.toString(16)}` } : 'pass';
     };
     const job = await rig.execute((await rig.plan(usdt, [w], dest.address)).id);
